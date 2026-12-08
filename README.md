@@ -13,7 +13,7 @@ Companion archive to the **Experiment Failed Successfully** YouTube channel and 
 
 ## Featured Premiere
 
-- **Short Film (YouTube):** *They Decoded Voyager's Golden Record. They Weren't Ready.* *(link added upon premiere)*
+- **Short Film (YouTube):** [They Decoded Voyager's Golden Record. They Weren't Ready.](https://youtu.be/4IcxBK81c4A)
 - **Source Essay:** ["I am… disturbed" (English)](essays/01-i-am-disturbed.md) · [Wersja polska](essays/pl/01-i-am-disturbed-pl.md)
 
 ---
